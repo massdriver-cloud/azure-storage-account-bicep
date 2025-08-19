@@ -3,7 +3,6 @@ name: azure-storage-account-bicep
 version: 1.0.0
 description: Creates a storage account using Bicep
 source_url: https://github.com/massdriver-cloud/azure-storage-account-bicep
-type: application
 steps:
 - path: storage-account
   provisioner: bicep
