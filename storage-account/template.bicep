@@ -30,5 +30,5 @@ output artifactTwo object = {
 }
 
 // Auto-generated param declarations from massdriver.yaml
-param azure_service_principal object
+param azure_authentication object
 param md_metadata object

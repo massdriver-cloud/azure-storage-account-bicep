@@ -3,11 +3,13 @@ name: azure-storage-account-bicep
 version: 1.0.0
 description: Creates a storage account using Bicep
 source_url: https://github.com/massdriver-cloud/azure-storage-account-bicep
+
 steps:
 - path: storage-account
   provisioner: bicep
   config:
     region: ".params.provisioner.region"
+
 params:
   required:
   - provisioner
@@ -37,21 +39,23 @@ params:
           type: string
           title: Storage SKU
           default: PREMIUM_LRS
+          
 connections:
   required:
-  - azure_service_principal
+  - azure_authentication
   properties:
-    azure_service_principal:
-      "$ref": massdriver/azure-service-principal
+    azure_authentication:
+      "$ref": azure-service-principal
+
 artifacts:
   required:
   - storage_account
   - two
   properties:
     storage_account:
-      "$ref": massdriver/azure-storage-account-blob
+      "$ref": azure-storage-account-blob
     two:
-      "$ref": massdriver/azure-storage-account-blob
+      "$ref": azure-storage-account-blob
 ui:
   ui:order:
   - provisioner
