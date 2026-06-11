@@ -15,13 +15,11 @@ output storageAccountId string = devtestlocal0000.id
 output storageAccountEndpoint string = devtestlocal0000.properties.primaryEndpoints.blob
 
 output artifactTwo object = {
-  data:  {
-    infrastructure: {
-      ari: devtestlocal0000.id
-      endpoint: devtestlocal0000.properties.primaryEndpoints.blob
-    }
-    security: {}
+  infrastructure: {
+    ari: devtestlocal0000.id
+    endpoint: devtestlocal0000.properties.primaryEndpoints.blob
   }
+  security: {}
   specs: {
     azure: {
       region: provisioner.region
